@@ -39,7 +39,7 @@ IT-специалист с 2 годами 3 месяцами опыта по р�
 | [Help Desk & Service Desk Operations Lab](https://github.com/blvxx/application-support-labs/tree/main/help-desk-operations-lab) | 8 тикет-кейсов, Windows diagnostics PowerShell, triage, escalation и шаблоны обращений |
 | [Linux Support Engineering Lab](https://github.com/blvxx/application-support-labs/tree/main/support-engineering-lab) | Сценарии диагностики, incident playbooks и Python log-triage CLI |
 | [Incident Investigation Lab](https://github.com/blvxx/application-support-labs/tree/main/incident-lab) | Webhook-инцидент, логи, SQL reconciliation, RCA и recovery |
-| [HookStorm](https://github.com/blvxx/HookStorm) | Open-source CLI для тестирования надёжности webhook-интеграций; [публичная Alpha 0.1.0a1](https://github.com/blvxx/HookStorm/releases/tag/v0.1.0a4) |
+| [HookStorm](https://github.com/blvxx/HookStorm) | Open-source CLI для тестирования надёжности webhook-интеграций; [публичная Alpha 0.1.0a4](https://github.com/blvxx/HookStorm/releases/tag/v0.1.0a4) |
 | [QA Engineering Evidence](https://github.com/blvxx/qa-engineering-labs) | API, browser, integration и data-quality testing |
 | [Playwright QA Lab](https://github.com/blvxx/E2E-Automation) | E2E-сценарии и документированные ручные проверки |
 | [Python Backend Projects](https://github.com/blvxx/python-backend-projects) | FastAPI, Telegram-интеграции, PostgreSQL, Redis и automation |

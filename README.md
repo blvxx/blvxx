@@ -36,7 +36,7 @@ IT-специалист с 2 годами 3 месяцами опыта по р�
 
 | Проект | Что можно проверить |
 |---|---|
-| [Application Support L2 Engineering Lab](https://github.com/blvxx/application-support-labs/tree/main/application-support-l2-lab) | Python JSONL log triage, request-ID correlation, 7 unit-тестов, PostgreSQL read-only investigation SQL, incident runbook и CI |
+| [Application Support L2 Engineering Lab](https://github.com/blvxx/application-support-labs/tree/main/application-support-l2-lab) | Python JSONL log triage, request-ID correlation, 9 unit-тестов, p95 latency, HTTP 5xx rate, PostgreSQL read-only SQL, sample RCA и CI |
 | [Help Desk & Service Desk Operations Lab](https://github.com/blvxx/application-support-labs/tree/main/help-desk-operations-lab) | 8 тикет-кейсов, Windows diagnostics PowerShell, triage, escalation и шаблоны обращений |
 | [Linux Support Engineering Lab](https://github.com/blvxx/application-support-labs/tree/main/support-engineering-lab) | Сценарии диагностики, incident playbooks и Python log-triage CLI |
 | [Incident Investigation Lab](https://github.com/blvxx/application-support-labs/tree/main/incident-lab) | Webhook-инцидент, логи, SQL reconciliation, RCA и recovery |

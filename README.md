@@ -57,11 +57,11 @@
 
 | Проект | Инженерное доказательство |
 |---|---|
-| [Application Support L2 Engineering Lab](https://github.com/blvxx/application-support-labs/tree/main/application-support-l2-lab) | JSONL log triage, request-ID correlation, p95 latency, HTTP 5xx rate, read-only SQL, RCA и тесты |
+| [Application Support L2 Engineering Lab](https://github.com/blvxx/application-support-labs/tree/main/application-support-l2-lab) | JSONL log triage, request-ID correlation, p95 latency, HTTP 5xx rate, read-only SQL, RCA и тесты; [engineering case study](https://blvxx.github.io/portfolio/case-studies.html#support) |
 | [HookStorm](https://github.com/blvxx/HookStorm) | Open-source CLI для проверки retries, duplicates, ordering, signatures и webhook receiver behavior; [engineering case study](https://blvxx.github.io/portfolio/case-studies.html#hookstorm); [последний опубликованный alpha](https://github.com/blvxx/HookStorm/releases/tag/v0.1.0a4) |
 | [QA Engineering Labs](https://github.com/blvxx/qa-engineering-labs) | API, browser, integration, FinTech и DWH/data-quality testing; [engineering case study](https://blvxx.github.io/portfolio/case-studies.html#qa) |
 | [E2E Automation](https://github.com/blvxx/E2E-Automation) | Playwright regression, React + TypeScript Workboard, Vitest и ручные QA evidence |
-| [Python Backend Projects](https://github.com/blvxx/python-backend-projects) | FastAPI, Telegram integrations, PostgreSQL, Redis и automation |
+| [Python Backend Projects](https://github.com/blvxx/python-backend-projects) | FastAPI, Telegram integrations, PostgreSQL, Redis и automation; [engineering case study](https://blvxx.github.io/portfolio/case-studies.html#backend) |
 | [SmartStock ERP Analytics](https://github.com/blvxx/SmartStock-ERP-Analytics) | 1C-inspired ETL, SQL analytics, inventory, ABC/XYZ, forecasting и Streamlit; [engineering case study](https://blvxx.github.io/portfolio/case-studies.html#smartstock) |
 | [Data Analytics & Dashboards](https://github.com/blvxx/Data-Analytics-Projects-Dashboards) | Воспроизводимые Python/SQL pipelines, RFM, cohorts и интерактивные dashboards |
 | [Fluxus Lima](https://github.com/blvxx/Fluxus-Lima-Excel.CSV) | Local-first CSV/XLSX catalog quality, comparison и marketplace template preflight |

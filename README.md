@@ -54,6 +54,16 @@
 - [Input Assistant](https://github.com/blvxx/Input-Assistant) — экспериментальный userscript для облегчённого ввода текста.
 - [Web Development & SMM Services](https://blvxx.github.io/Web-Development-Services/) — отдельная клиентская витрина; не смешивается с инженерным портфолио.
 
+
+## Architecture maps
+
+A few visual entry points into the engineering work:
+
+- [Application Support — incident investigation flow](https://github.com/blvxx/application-support-labs/blob/main/docs/incident-investigation-flow.svg)
+- [QA Engineering — quality gates](https://github.com/blvxx/qa-engineering-labs/blob/main/docs/qa-quality-gates.svg)
+- [SmartStock — ERP analytics pipeline](https://github.com/blvxx/SmartStock-ERP-Analytics/blob/main/docs/analytics-pipeline.svg)
+- [HookStorm — webhook test lifecycle](https://github.com/blvxx/HookStorm/blob/main/docs/webhook-test-lifecycle.svg)
+
 ## Как читать это портфолио
 
 - В каждом проекте есть собственные инструкции, область применения и ограничения.

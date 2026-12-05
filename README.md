@@ -11,7 +11,7 @@
 </p>
 
 <!-- PROFILE_CARD_START -->
-<!-- Personal visual card will be added here after the final image is supplied. Planned path: assets/profile-card.png -->
+<!-- Approved original 400x400 visual card. Add at assets/profile-card.webp without cropping or resizing. -->
 <!-- PROFILE_CARD_END -->
 
 <p align="center">

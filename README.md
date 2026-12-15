@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-static.svg">
-  <img src="./assets/hero-motion.svg" width="100%" alt="Animated layered violet light waves on a dark background">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/saturn-still-v2.svg">
+  <img src="./assets/saturn-orbit-v2.svg" width="100%" alt="Animated Saturn with glowing violet rings, stars and cosmic nebula">
 </picture>
 
 

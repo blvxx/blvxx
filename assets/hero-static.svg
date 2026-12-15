@@ -114,15 +114,12 @@
 
   <!-- small moon on a slow orbital path -->
   <circle r="4.1" fill="url(#moon)" stroke="#E3D5F9" stroke-width=".7">
-    <animateMotion dur="22s" repeatCount="indefinite" path="M250 85 C290 18 510 18 570 85 C530 166 300 169 250 85"/>
   </circle>
 
   <!-- passing light point -->
   <circle r="2.2" fill="#F0E6FF">
-    <animateMotion dur="13s" repeatCount="indefinite" path="M-10 166 C135 93 204 124 308 150 S515 174 640 100 761 51 840 70"/>
   </circle>
   <circle r="8" fill="#A987D2" opacity=".15">
-    <animateMotion dur="13s" repeatCount="indefinite" path="M-10 166 C135 93 204 124 308 150 S515 174 640 100 761 51 840 70"/>
   </circle>
 
   <rect x=".6" y=".6" width="828.8" height="188.8" rx="15.4" fill="none" stroke="#514064" stroke-opacity=".72"/>

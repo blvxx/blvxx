@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="./assets/hero-motion.svg" width="100%" alt="Animated dark purple wave banner">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-static.svg">
+  <img src="./assets/hero-motion.svg" width="100%" alt="Animated layered violet light waves on a dark background">
+</picture>
 
 # Артём Калинин · `blvxx`
 

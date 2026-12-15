@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="190" viewBox="0 0 830 190" role="img" aria-labelledby="t d">
+<title id="t">blvxx — violet wave banner</title>
+<desc id="d">Layered violet light waves over a dark background, static reduced-motion variant.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080810"/><stop offset=".52" stop-color="#100C1C"/><stop offset="1" stop-color="#080810"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#8B5CF6" stop-opacity=".24"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+ <linearGradient id="wave" x1="0" y1="0" x2="1" y2=".2"><stop stop-color="#7656B7" stop-opacity=".12"/><stop offset=".24" stop-color="#B18BEE" stop-opacity=".85"/><stop offset=".52" stop-color="#7656B7" stop-opacity=".24"/><stop offset=".8" stop-color="#D5B8FF" stop-opacity=".9"/><stop offset="1" stop-color="#694B9D" stop-opacity=".12"/></linearGradient>
+ <clipPath id="clip"><rect width="830" height="190" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+ <rect width="830" height="190" fill="url(#bg)"/>
+ <ellipse cx="145" cy="92" rx="270" ry="170" fill="url(#glow)"/>
+ <ellipse cx="700" cy="85" rx="250" ry="170" fill="url(#glow)"/>
+ <path d="M-30 138 C75 46 174 32 278 82 S464 171 568 99 744 18 864 70" fill="none" stroke="#38264F" stroke-width="24" opacity=".22"/>
+ <path d="M-30 138 C75 46 174 32 278 82 S464 171 568 99 744 18 864 70" fill="none" stroke="url(#wave)" stroke-width="1.8" opacity=".9"/>
+ <path d="M-30 154 C86 72 188 52 296 102 S474 184 590 116 748 52 864 102" fill="none" stroke="#7456A7" stroke-width="1.2" opacity=".5"/>
+ <path d="M-35 111 C75 27 180 13 286 67 S475 153 590 79 750 4 865 49" fill="none" stroke="#9D78CE" stroke-width="1.2" opacity=".5"/>
+ <path d="M-20 169 C94 93 204 76 310 124 S488 196 610 133 754 80 852 121" fill="none" stroke="#684A91" stroke-width="1" opacity=".4"/>
+ <path d="M-20 92 C92 12 193 2 301 52 S490 132 610 63 754 -4 858 37" fill="none" stroke="#684A91" stroke-width="1" opacity=".35"/>
+ <path d="M-30 145 C82 58 180 45 286 95 S468 180 580 107 746 38 860 89" fill="none" stroke="#BFA4EE" stroke-width=".8" opacity=".5"/>
+ <path d="M-30 121 C80 38 182 27 290 76 S470 160 584 91 746 20 860 65" fill="none" stroke="#D8C4F5" stroke-width="1.1" opacity=".4"/>
+ <path d="M-30 138 C75 46 174 32 278 82 S464 171 568 99 744 18 864 70" fill="none" stroke="#E4D4FF" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 55" opacity=".48"/>
+ <g fill="#E4D7FA" opacity=".65">
+  <circle cx="82" cy="43" r="1.3"/><circle cx="154" cy="153" r="1.1"/><circle cx="240" cy="28" r="1.1"/>
+  <circle cx="336" cy="164" r="1.2"/><circle cx="435" cy="24" r="1.1"/><circle cx="523" cy="153" r="1.2"/>
+  <circle cx="626" cy="34" r="1.1"/><circle cx="710" cy="151" r="1.2"/><circle cx="781" cy="43" r="1.3"/>
+ </g>
+ <rect x=".6" y=".6" width="828.8" height="188.8" rx="15.4" fill="none" stroke="#514064" stroke-opacity=".72"/>
+</g>
+</svg>

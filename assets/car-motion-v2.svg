@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="230" viewBox="0 0 830 230" role="img" aria-labelledby="title desc">
+<title id="title">BLVXX — Touge night drift</title>
+<desc id="desc">A top-down 2D white Japanese 1980s coupe circles a winding neon-lit mountain circuit and drifts through the bends, leaving tire smoke and skid marks.</desc>
+<defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#090713"/><stop offset=".52" stop-color="#171025"/><stop offset="1" stop-color="#090711"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#9E61C4" stop-opacity=".32"/><stop offset="1" stop-color="#9E61C4" stop-opacity="0"/></radialGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#2B2635"/><stop offset=".5" stop-color="#171620"/><stop offset="1" stop-color="#262131"/></linearGradient>
+  <linearGradient id="carpaint" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".45" stop-color="#E7E1EC"/><stop offset="1" stop-color="#AFA7BA"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#A69AB8"/><stop offset=".42" stop-color="#353143"/><stop offset="1" stop-color="#11111A"/></linearGradient>
+  <linearGradient id="headlight"><stop stop-color="#FFF9E6" stop-opacity=".75"/><stop offset="1" stop-color="#E1B9FF" stop-opacity="0"/></linearGradient>
+  <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+  <filter id="tiny"><feGaussianBlur stdDeviation="2.2"/></filter>
+  <path id="circuit" d="M 155 154 C 90 154 70 98 118 57 C 168 16 243 37 292 87 C 341 137 397 179 466 150 C 527 124 547 60 620 52 C 690 45 741 88 729 136 C 718 181 662 191 616 170 C 548 139 518 95 457 75 C 379 49 324 91 276 131 C 233 166 193 171 155 154 Z"/>
+</defs>
+<rect width="830" height="230" rx="15" fill="url(#sky)"/>
+<ellipse cx="425" cy="114" rx="420" ry="170" fill="url(#glow)"/>
+<path d="M0 102 L46 70 73 87 110 44 148 81 190 58 230 91 276 62 325 93 367 50 407 86 452 62 496 93 543 49 585 86 629 60 674 95 719 56 760 90 830 53 V230 H0Z" fill="#100D19" opacity=".8"/>
+<g fill="#C28DEB" opacity=".65"><circle cx="49" cy="83" r="1.2"/><circle cx="96" cy="71" r="1"/><circle cx="206" cy="72" r="1.1"/><circle cx="354" cy="73" r="1"/><circle cx="584" cy="71" r="1.2"/><circle cx="740" cy="82" r="1"/></g>
+<circle cx="715" cy="34" r="23" fill="#B780D7" opacity=".1" filter="url(#soft)"/>
+<circle cx="715" cy="34" r="13" fill="#DCC8EE" opacity=".13"/>
+<g fill="#6C3D7E" opacity=".52">
+ <circle cx="31" cy="17" r="16"/><circle cx="48" cy="24" r="19"/><circle cx="65" cy="9" r="15"/><circle cx="84" cy="23" r="17"/>
+ <circle cx="784" cy="204" r="20"/><circle cx="803" cy="189" r="18"/><circle cx="817" cy="217" r="17"/><circle cx="765" cy="220" r="15"/>
+</g>
+<g fill="#C77ED6" opacity=".34">
+ <circle cx="23" cy="15" r="4"/><circle cx="51" cy="8" r="4"/><circle cx="71" cy="29" r="3"/><circle cx="794" cy="200" r="4"/><circle cx="814" cy="214" r="3"/><circle cx="779" cy="223" r="4"/>
+</g>
+<use href="#circuit" fill="none" stroke="#0A080F" stroke-width="104" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#circuit" fill="none" stroke="#665174" stroke-width="94" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#circuit" fill="none" stroke="url(#road)" stroke-width="82" stroke-linecap="round" stroke-linejoin="round"/>
+<use href="#circuit" fill="none" stroke="#B6A1C9" stroke-width="1.5" stroke-opacity=".6" stroke-dasharray="3 7"/>
+<use href="#circuit" fill="none" stroke="#D8C5E7" stroke-width="2.1" stroke-opacity=".63" stroke-dasharray="15 22"/>
+<use href="#circuit" fill="none" stroke="#A78AB9" stroke-width="1.8" stroke-opacity=".42" stroke-dasharray="2 16"/>
+<path d="M 79 118 C 92 65 153 38 202 63 C 250 88 259 137 305 151" fill="none" stroke="#07070D" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="18 12" opacity=".66"/>
+<path d="M 84 127 C 102 78 151 52 194 72 C 236 91 254 143 296 160" fill="none" stroke="#09080F" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="12 14" opacity=".57"/>
+<path d="M 530 157 C 575 183 616 195 663 174 C 715 151 724 109 693 81" fill="none" stroke="#08070F" stroke-width="3" stroke-linecap="round" stroke-dasharray="17 12" opacity=".55"/>
+<g>
+ <g transform="translate(88 64) rotate(-23)"><rect x="-13" y="-7" width="26" height="14" rx="2" fill="#C8B2D8"/><path d="M-7 -4L-2 0 -7 4 M2 -4L7 0 2 4" fill="none" stroke="#8A4F9C" stroke-width="2"/></g>
+ <g transform="translate(728 73) rotate(24)"><rect x="-13" y="-7" width="26" height="14" rx="2" fill="#C8B2D8"/><path d="M-7 -4L-2 0 -7 4 M2 -4L7 0 2 4" fill="none" stroke="#8A4F9C" stroke-width="2"/></g>
+ <g fill="#F1B878"><circle cx="112" cy="33" r="2.2"/><circle cx="166" cy="17" r="2.2"/><circle cx="231" cy="27" r="2.2"/><circle cx="573" cy="30" r="2.2"/><circle cx="669" cy="32" r="2.2"/><circle cx="750" cy="115" r="2.2"/></g>
+ <g fill="#F1B878" opacity=".28" filter="url(#tiny)"><circle cx="112" cy="33" r="7"/><circle cx="166" cy="17" r="7"/><circle cx="231" cy="27" r="7"/><circle cx="573" cy="30" r="7"/><circle cx="669" cy="32" r="7"/><circle cx="750" cy="115" r="7"/></g>
+</g>
+<g font-family="Arial, sans-serif"><text x="22" y="215" font-size="10" font-weight="700" letter-spacing="3" fill="#E7D7F2">BLVXX</text><text x="75" y="215" font-size="8" letter-spacing="2" fill="#9D82B2">TOUGE / NIGHT RUN</text></g>
+<g>
+ <animateMotion dur="9.2s" repeatCount="indefinite" rotate="auto" calcMode="spline" keySplines=".4 0 .6 1" keyTimes="0;1"><mpath href="#circuit"/></animateMotion>
+ <g>
+  <animateTransform attributeName="transform" type="rotate" values="0;7;18;12;-8;0" keyTimes="0;.18;.34;.55;.78;1" dur="3.1s" repeatCount="indefinite" additive="sum"/>
+  <g fill="#D7C8E4">
+   <circle cx="-46" cy="-7" r="6" opacity=".2" filter="url(#tiny)"><animate attributeName="r" values="4;10;17" dur="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".25;.14;0" dur="1.5s" repeatCount="indefinite"/></circle>
+   <circle cx="-59" cy="8" r="8" opacity=".16" filter="url(#soft)"><animate attributeName="r" values="6;13;20" dur="1.8s" begin="-.6s" repeatCount="indefinite"/><animate attributeName="opacity" values=".2;.1;0" dur="1.8s" begin="-.6s" repeatCount="indefinite"/></circle>
+   <circle cx="-38" cy="13" r="4" opacity=".25" filter="url(#tiny)"><animate attributeName="r" values="3;8;14" dur="1.3s" begin="-.3s" repeatCount="indefinite"/><animate attributeName="opacity" values=".24;.12;0" dur="1.3s" begin="-.3s" repeatCount="indefinite"/></circle>
+  </g>
+  <path d="M-42 -12L-60 -18 M-42 12L-60 18" stroke="#05050A" stroke-width="3" stroke-linecap="round" opacity=".7" stroke-dasharray="7 5"><animate attributeName="stroke-dashoffset" from="0" to="-24" dur=".8s" repeatCount="indefinite"/></path>
+  <path d="M34 -9 L99 -25 L99 0 L34 -3Z" fill="url(#headlight)" opacity=".43"><animate attributeName="opacity" values=".2;.55;.2" dur="2s" repeatCount="indefinite"/></path>
+  <path d="M34 9 L99 25 L99 0 L34 3Z" fill="url(#headlight)" opacity=".43"><animate attributeName="opacity" values=".2;.55;.2" dur="2s" repeatCount="indefinite"/></path>
+  <g id="coupe">
+   <ellipse cx="0" cy="2" rx="43" ry="24" fill="#05040A" opacity=".72"/>
+   <g fill="#08080E" stroke="#5A5364" stroke-width="1">
+    <rect x="-25" y="-22" width="15" height="10" rx="3"/><rect x="15" y="-22" width="15" height="10" rx="3"/>
+    <rect x="-25" y="12" width="15" height="10" rx="3"/><rect x="15" y="12" width="15" height="10" rx="3"/>
+   </g>
+   <g fill="#9891A4"><rect x="-22" y="-19" width="9" height="4" rx="1"/><rect x="18" y="-19" width="9" height="4" rx="1"/><rect x="-22" y="15" width="9" height="4" rx="1"/><rect x="18" y="15" width="9" height="4" rx="1"/></g>
+   <path d="M-38 -10 C-35 -19 -27 -21 -16 -21 H17 C29 -21 36 -16 39 -7 L41 0 L39 8 C35 17 28 21 17 21 H-17 C-29 21 -36 17 -39 8 L-41 0Z" fill="url(#carpaint)" stroke="#F7F1FC" stroke-width="1.4"/>
+   <path d="M-36 -11 Q-41 0 -36 11" fill="none" stroke="#5B5266" stroke-width="2"/>
+   <path d="M-32 -13 L-24 -16 H-11 V16 H-24 L-32 13Z" fill="#2A2732" stroke="#D0C6D9" stroke-width=".8"/>
+   <path d="M-29 -10 H-15 V10 H-29" fill="url(#glass)"/>
+   <path d="M-12 -16 C-8 -18 10 -18 16 -15 L24 -9 V9 L16 15 C8 18 -8 18 -12 15 L-18 9 V-9Z" fill="#C9C1D2" stroke="#7C718B" stroke-width="1"/>
+   <path d="M-13 -13 Q0 -17 13 -13 L19 -7 V7 L13 13 Q0 17 -13 13 L-17 7 V-7Z" fill="url(#glass)"/>
+   <path d="M1 -14V14" stroke="#B9ADC8" stroke-width="1.2" opacity=".75"/>
+   <path d="M-14 -7H18 M-14 7H18" stroke="#655C72" stroke-width=".8" opacity=".65"/>
+   <path d="M21 -12 Q33 -10 36 -5 L38 0 L36 5 Q32 11 21 12 L18 7 V-7Z" fill="#20202A" stroke="#736B7B" stroke-width=".8"/>
+   <path d="M22 -8H34 M22 8H34" stroke="#C8BED2" stroke-width="1" opacity=".45"/>
+   <path d="M27 -14 L34 -13 L36 -9" stroke="#E3D7ED" stroke-width="1.3" fill="none"/>
+   <path d="M-8 -20H20 M-8 20H20" stroke="#A64B69" stroke-width="2.2" opacity=".9"/>
+   <rect x="-39" y="-12" width="4" height="8" rx="1" fill="#F05B78"><animate attributeName="opacity" values=".7;1;.7" dur="1.2s" repeatCount="indefinite"/></rect>
+   <rect x="-39" y="4" width="4" height="8" rx="1" fill="#F05B78"><animate attributeName="opacity" values=".7;1;.7" dur="1.2s" repeatCount="indefinite"/></rect>
+   <rect x="37" y="-11" width="4" height="7" rx="1" fill="#FFF4D8"/>
+   <rect x="37" y="4" width="4" height="7" rx="1" fill="#FFF4D8"/>
+   <path d="M-3 -3H9" stroke="#D9D0E2" stroke-width="1" opacity=".55"/>
+  </g>
+ </g>
+</g>
+<rect x=".7" y=".7" width="828.6" height="228.6" rx="14.3" fill="none" stroke="#5B416E" stroke-opacity=".88"/>
+</svg>

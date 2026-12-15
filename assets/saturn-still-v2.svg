@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="830" height="210" viewBox="0 0 830 210" role="img" aria-labelledby="title desc">
 <title id="title">Saturn — violet cosmic profile banner (static)</title>
-<desc id="desc">A large lavender Saturn with bright rings, atmospheric bands, stars and purple nebula. Static reduced-motion version.</desc>
+<desc id="desc">A large lavender Saturn with detailed atmospheric bands, cloud systems, bright rings, stars and purple nebula. Static reduced-motion version.</desc>
 <defs>
   <linearGradient id="space" x1="0" y1="0" x2="1" y2="1">
     <stop stop-color="#070710"/><stop offset=".48" stop-color="#120B20"/><stop offset="1" stop-color="#080811"/>
@@ -76,18 +76,46 @@
   <circle cx="415" cy="104" r="78" fill="url(#nebulaA)" opacity=".8"/>
   <circle cx="415" cy="104" r="62" fill="#6A4D8A" opacity=".22"/>
   <circle cx="415" cy="104" r="61" fill="url(#saturnSurface)" stroke="#E1D2F7" stroke-width="1.5" stroke-opacity=".72"/>
-  <g clip-path="url(#planetClip)" opacity=".68">
-    <path d="M349 65 C383 53 449 55 481 69" fill="none" stroke="#F6EDFF" stroke-width="7" opacity=".42"/>
-    <path d="M350 78 C385 68 447 68 480 81" fill="none" stroke="#654A83" stroke-width="6" opacity=".54"/>
-    <path d="M351 91 C386 82 447 82 479 94" fill="none" stroke="#E9DCFA" stroke-width="5" opacity=".34"/>
-    <path d="M353 105 C389 96 445 97 477 109" fill="none" stroke="#493358" stroke-width="7" opacity=".54"/>
-    <path d="M356 120 C390 112 443 112 474 124" fill="none" stroke="#D6C1EF" stroke-width="4" opacity=".32"/>
-    <path d="M361 135 C392 129 439 129 469 139" fill="none" stroke="#493355" stroke-width="5" opacity=".48"/>
-    <path d="M369 149 C397 145 432 145 459 151" fill="none" stroke="#D7C2F2" stroke-width="2" opacity=".2"/>
-    <path d="M358 88 C385 81 451 82 474 91" fill="none" stroke="#FFF8FF" stroke-width="1.3" opacity=".5"/>
-    <path d="M356 116 C389 108 447 109 476 119" fill="none" stroke="#2B1D3D" stroke-width="1.7" opacity=".5"/>
+  <g clip-path="url(#planetClip)">
+    <!-- Wide atmospheric bands move across the visible globe, simulating axial rotation. -->
+    <g opacity=".72">
+      <path d="M337 65 C377 53 451 55 493 69" fill="none" stroke="#F6EDFF" stroke-width="8" opacity=".42"/>
+      <path d="M337 78 C378 68 449 68 492 81" fill="none" stroke="#654A83" stroke-width="7" opacity=".58"/>
+      <path d="M337 91 C379 82 449 82 491 94" fill="none" stroke="#E9DCFA" stroke-width="5.5" opacity=".38"/>
+      <path d="M337 105 C380 96 448 97 490 109" fill="none" stroke="#493358" stroke-width="8" opacity=".58"/>
+      <path d="M337 120 C381 112 446 112 487 124" fill="none" stroke="#D6C1EF" stroke-width="5" opacity=".38"/>
+      <path d="M337 135 C382 129 443 129 483 139" fill="none" stroke="#493355" stroke-width="6" opacity=".52"/>
+      <path d="M337 149 C382 145 440 145 478 151" fill="none" stroke="#D7C2F2" stroke-width="3" opacity=".26"/>
+      <path d="M337 88 C380 81 450 82 489 91" fill="none" stroke="#FFF8FF" stroke-width="1.5" opacity=".54"/>
+      <path d="M337 116 C380 108 449 109 490 119" fill="none" stroke="#2B1D3D" stroke-width="2" opacity=".55"/>
+      
+    </g>
+    <!-- Faster, thinner cloud streams slide in the opposite direction. -->
+    <g opacity=".4" fill="none" stroke-linecap="round">
+      <path d="M340 72 C378 64 451 64 490 74" stroke="#F2E8FF" stroke-width="2.2"/>
+      <path d="M340 99 C381 93 449 93 490 102" stroke="#E4D2FA" stroke-width="1.7"/>
+      <path d="M340 129 C382 123 446 123 488 133" stroke="#E4D2FA" stroke-width="1.9"/>
+      <path d="M340 143 C382 138 445 138 486 147" stroke="#8F6BAD" stroke-width="2"/>
+      
+    </g>
+    <!-- A small atmospheric storm travels along the cloud deck. -->
+    <g opacity=".55">
+      <ellipse cx="414" cy="99" rx="13" ry="5.5" fill="#4B345F" opacity=".62"/>
+      <path d="M402 99 C405 92 415 91 422 95 C427 98 422 103 415 103 C410 103 408 99 412 97" fill="none" stroke="#E8D9FA" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M402 100 C408 106 418 107 425 102" fill="none" stroke="#B99ADB" stroke-width="1.1" stroke-linecap="round"/>
+      
+      
+    </g>
+    <!-- Gentle moving limb shade gives the globe a changing light phase. -->
+    <ellipse cx="415" cy="104" rx="20" ry="58" fill="#21152F" opacity=".13">
+      
+      
+    </ellipse>
+    <path d="M350 88 C385 81 451 82 480 91" fill="none" stroke="#FFF8FF" stroke-width="1.2" opacity=".44"/>
   </g>
-  <ellipse cx="394" cy="72" rx="19" ry="11" fill="#FFF8FF" opacity=".11"/>
+  <ellipse cx="394" cy="72" rx="19" ry="11" fill="#FFF8FF" opacity=".11">
+    
+  </ellipse>
   <path d="M380 70 C395 54 423 47 445 59" fill="none" stroke="#FFF3FF" stroke-width="1.5" opacity=".4"/>
 
   <!-- Front part of the rings crosses the globe -->

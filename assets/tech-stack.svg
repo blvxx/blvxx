@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="112" viewBox="0 0 830 112" role="img" aria-labelledby="title desc">
+  <title id="title">Technology stack</title>
+  <desc id="desc">Python, FastAPI, SQL, PostgreSQL, pytest, Playwright, Docker and GitHub Actions.</desc>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <!-- Python -->
+    <g transform="translate(11 6)">
+      <rect width="94" height="100" rx="13" fill="#14131D" stroke="#343044"/>
+      <rect x="1" y="1" width="92" height="2" rx="1" fill="#5FA8E8" opacity=".9"/>
+      <g transform="translate(47 39)">
+        <path d="M-2 -18 C-15 -18 -18 -15 -18 -7 V2 H1 V7 H13 V-3 C13 -12 9 -18 -2 -18Z" fill="#3776AB"/>
+        <path d="M2 18 C15 18 18 15 18 7 V-2 H-1 V-7 H-13 V3 C-13 12 -9 18 2 18Z" fill="#FFD43B"/>
+        <circle cx="-7" cy="-10" r="2" fill="#EAF4FF"/>
+        <circle cx="7" cy="10" r="2" fill="#FFF8D6"/>
+      </g>
+      <text x="47" y="84" font-size="12" font-weight="600" fill="#F2EFF8">Python</text>
+    </g>
+    <!-- FastAPI -->
+    <g transform="translate(113 6)">
+      <rect width="94" height="100" rx="13" fill="#14131D" stroke="#343044"/>
+      <rect x="1" y="1" width="92" height="2" rx="1" fill="#21C49B" opacity=".95"/>
+      <g transform="translate(47 39)" fill="none" stroke="#21C49B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-16 -15 L0 -15 L15 0 L0 15 L-16 15"/>
+        <path d="M-7 -7 L8 -7 M-7 0 L13 0 M-7 7 L8 7" stroke-width="2.7"/>
+      </g>
+      <text x="47" y="84" font-size="12" font-weight="600" fill="#F2EFF8">FastAPI</text>
+    </g>
+    <!-- SQL -->
+    <g transform="translate(215 6)">
+      <rect width="94" height="100" rx="13" fill="#14131D" stroke="#343044"/>
+      <rect x="1" y="1" width="92" height="2" rx="1" fill="#4B8ACB" opacity=".95"/>
+      <g transform="translate(47 39)" fill="none" stroke="#6BA8E8" stroke-width="3">
+        <ellipse cx="0" cy="-12" rx="17" ry="7"/>
+        <path d="M-17 -12 V12 C-17 21 17 21 17 12 V-12"/>
+        <path d="M-17 0 C-17 9 17 9 17 0 M-17 11 C-17 20 17 20 17 11" opacity=".85"/>
+      </g>
+      <text x="47" y="84" font-size="12" font-weight="600" fill="#F2EFF8">SQL</text>
+    </g>
+    <!-- PostgreSQL -->
+    <g transform="translate(317 6)">
+      <rect width="94" height="100" rx="13" fill="#14131D" stroke="#343044"/>
+      <rect x="1" y="1" width="92" height="2" rx="1" fill="#5A91C8" opacity=".95"/>
+      <g transform="translate(47 39)" fill="none" stroke="#699BC8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-15 13 C-18 4 -14 -15 -5 -18 C1 -20 11 -16 13 -8 C17 -5 16 2 12 5 L11 14 C10 18 5 18 5 14 L5 7 C1 12 -5 14 -9 10 L-9 17"/>
+        <path d="M9 -7 C16 -10 19 -5 18 1 C17 7 14 9 12 9"/>
+        <circle cx="4" cy="-9" r="1.5" fill="#699BC8" stroke="none"/>
+      </g>
+      <text x="47" y="84" font-size="11.5" font-weight="600" fill="#F2EFF8">PostgreSQL</text>
+    </g>
+    <!-- pytest -->
+    <g transform="translate(419 6)">
+      <rect width="94" height="100" rx="13" fill="#14131D" stroke="#343044"/>
+      <rect x="1" y="1" width="92" height="2" rx="1" fill="#E6A15B" opacity=".95"/>
+      <g transform="translate(47 38)" fill="none" stroke="#E6A15B" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-8 -16 H8 M-4 -16 V-3 L-16 15 Q-18 19 -12 19 H12 Q18 19 16 15 L4 -3 V-16"/>
+        <path d="M-11 9 H10" stroke="#79C99B" stroke-width="3.5"/>
+        <path d="M-3 13 L1 17 L9 8" stroke="#79C99B" stroke-width="2.8"/>
+      </g>
+      <text x="47" y="84" font-size="12" font-weight="600" fill="#F2EFF8">pytest</text>
+    </g>
+    <!-- Playwright -->
+    <g transform="translate(521 6)">
+      <rect width="94" height="100" rx="13" fill="#14131D" stroke="#343044"/>
+      <rect x="1" y="1" width="92" height="2" rx="1" fill="#45B889" opacity=".95"/>
+      <g transform="translate(47 39)">
+        <rect x="-19" y="-15" width="38" height="29" rx="4" fill="none" stroke="#45B889" stroke-width="2.8"/>
+        <path d="M-19 -7 H19" stroke="#45B889" stroke-width="2.4"/>
+        <circle cx="-13" cy="-11" r="1.4" fill="#B9F0D8"/>
+        <path d="M-3 -1 L10 5 L-3 11Z" fill="#45B889"/>
+      </g>
+      <text x="47" y="84" font-size="11.5" font-weight="600" fill="#F2EFF8">Playwright</text>
+    </g>
+    <!-- Docker -->
+    <g transform="translate(623 6)">
+      <rect width="94" height="100" rx="13" fill="#14131D" stroke="#343044"/>
+      <rect x="1" y="1" width="92" height="2" rx="1" fill="#2496ED" opacity=".95"/>
+      <g transform="translate(47 39)" fill="#2496ED">
+        <rect x="-15" y="-12" width="8" height="7" rx="1"/>
+        <rect x="-5" y="-12" width="8" height="7" rx="1"/>
+        <rect x="5" y="-12" width="8" height="7" rx="1"/>
+        <rect x="-15" y="-3" width="8" height="7" rx="1"/>
+        <rect x="-5" y="-3" width="8" height="7" rx="1"/>
+        <rect x="5" y="-3" width="8" height="7" rx="1"/>
+        <path d="M-20 7 H19 C16 17 8 21 -3 20 C-14 19 -20 14 -20 7Z"/>
+        <path d="M19 3 C24 -2 27 1 27 5 C24 7 21 7 17 7" fill="none" stroke="#2496ED" stroke-width="3"/>
+      </g>
+      <text x="47" y="84" font-size="12" font-weight="600" fill="#F2EFF8">Docker</text>
+    </g>
+    <!-- GitHub Actions -->
+    <g transform="translate(725 6)">
+      <rect width="94" height="100" rx="13" fill="#14131D" stroke="#343044"/>
+      <rect x="1" y="1" width="92" height="2" rx="1" fill="#B7A1E8" opacity=".95"/>
+      <g transform="translate(47 39)" fill="none" stroke="#B7A1E8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-13 -13 L0 0 L13 -13 M0 0 L0 15"/>
+        <circle cx="-13" cy="-13" r="5" fill="#B7A1E8" stroke="none"/>
+        <circle cx="13" cy="-13" r="5" fill="#8FD1B3" stroke="none"/>
+        <circle cx="0" cy="15" r="5" fill="#78A8E8" stroke="none"/>
+        <circle cx="0" cy="0" r="3.2" fill="#F2EFF8" stroke="none"/>
+      </g>
+      <text x="47" y="79" font-size="9.8" font-weight="600" fill="#F2EFF8">GitHub</text>
+      <text x="47" y="91" font-size="9.8" font-weight="600" fill="#F2EFF8">Actions</text>
+    </g>
+  </g>
+</svg>

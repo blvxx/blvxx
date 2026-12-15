@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="230" viewBox="0 0 830 230" role="img" aria-labelledby="t d">
+<title id="t">Midnight violet — white retro coupe (static)</title>
+<desc id="d">A clean white vintage coupe in a cinematic dark violet night scene, with headlights, glossy paint and road reflections; static reduced-motion variant.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#080711"/><stop offset=".62" stop-color="#171025"/><stop offset="1" stop-color="#090710"/></linearGradient>
+ <radialGradient id="nebula"><stop stop-color="#8455B8" stop-opacity=".38"/><stop offset="1" stop-color="#5B3A81" stop-opacity="0"/></radialGradient>
+ <linearGradient id="body" x1="0" y1="0" x2=".12" y2="1"><stop stop-color="#FFFFFF"/><stop offset=".28" stop-color="#E9E4F0"/><stop offset=".58" stop-color="#AAA3B8"/><stop offset=".82" stop-color="#5D536D"/><stop offset="1" stop-color="#282231"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C9B7E2"/><stop offset=".45" stop-color="#373047"/><stop offset="1" stop-color="#100F19"/></linearGradient>
+ <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#171321"/><stop offset="1" stop-color="#05050A"/></linearGradient>
+ <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9E72D2" stop-opacity="0"/><stop offset=".5" stop-color="#DCC4FA" stop-opacity=".8"/><stop offset="1" stop-color="#9E72D2" stop-opacity="0"/></linearGradient>
+ <radialGradient id="lamp"><stop stop-color="#FFF8E9" stop-opacity=".95"/><stop offset=".28" stop-color="#D7B8FF" stop-opacity=".65"/><stop offset="1" stop-color="#9A6BC9" stop-opacity="0"/></radialGradient>
+ <clipPath id="frame"><rect width="830" height="230" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <rect width="830" height="230" fill="url(#bg)"/>
+ <ellipse cx="145" cy="68" rx="270" ry="155" fill="url(#nebula)"/>
+ <ellipse cx="700" cy="74" rx="270" ry="155" fill="url(#nebula)"/>
+ <circle cx="658" cy="53" r="30" fill="#C5A3ED" opacity=".14"/>
+ <circle cx="658" cy="53" r="22" fill="#D9C6F0" opacity=".13"/>
+ <g fill="#E8DEFF">
+  <circle cx="68" cy="36" r="1.1"/><circle cx="132" cy="72" r=".8"/><circle cx="214" cy="28" r="1"/>
+  <circle cx="315" cy="56" r=".8"/><circle cx="484" cy="25" r="1"/><circle cx="555" cy="68" r=".8"/>
+  <circle cx="746" cy="32" r="1.1"/><circle cx="790" cy="90" r=".8"/>
+ </g>
+ <path d="M0 174 C160 164 280 173 415 168 S690 160 830 169 V230 H0Z" fill="url(#road)"/>
+ <path d="M0 174 C160 164 280 173 415 168 S690 160 830 169" fill="none" stroke="#7C5BA2" stroke-width="1" opacity=".35"/>
+ <!-- distant architecture -->
+ <g fill="#1C1729" opacity=".82">
+  <path d="M45 169V99h22v70 M74 169V119h15v50 M704 166V92h19v74 M730 166V113h34v53 M778 167V75h16v92"/>
+ </g>
+ <g fill="#A987D2" opacity=".36">
+  <path d="M52 112h4v11h-4z M52 132h4v11h-4z M710 106h5v9h-5z M710 124h5v9h-5z M785 89h4v9h-4z"/>
+ </g>
+ <!-- road reflections -->
+ <path d="M130 190h215l-35 5H100z" fill="#8B65B2" opacity=".18"/>
+ <path d="M433 187h190l-40 5H465z" fill="#9A6AC7" opacity=".16"/>
+ <path d="M285 198h265l-70 3H320z" fill="url(#reflection)" opacity=".55">
+  
+ </path>
+ <path d="M180 207h180l-42 2H206z M510 209h135l-32 2h-84z" fill="#9B72C7" opacity=".22"/>
+ <!-- car ground shadow -->
+ <ellipse cx="422" cy="177" rx="240" ry="17" fill="#030308" opacity=".82"/>
+ <ellipse cx="420" cy="179" rx="180" ry="8" fill="#986AC4" opacity=".25">
+  
+ </ellipse>
+ <!-- headlight beams -->
+ <path d="M614 126 L825 101 L825 167 L610 143Z" fill="#B995E8" opacity=".08"/>
+ <path d="M614 126 L825 112 L825 145 L610 137Z" fill="#F2DFFF" opacity=".08">
+  
+ </path>
+ <!-- body silhouette -->
+ <path d="M158 151 C174 143 193 137 224 132 L287 93 C317 75 349 68 409 67 L504 69 C535 70 566 84 594 105 L633 118 C653 123 671 136 678 151 L674 163 C656 170 627 173 601 173 L231 173 C197 173 169 168 154 162Z" fill="url(#body)" stroke="#F0E7F8" stroke-width="1.6"/>
+ <!-- lower sill and rear bumper -->
+ <path d="M164 158 C213 164 275 163 329 164 L596 164 C633 164 657 160 675 153 L672 163 C649 173 618 176 584 176 H238 C203 176 175 171 158 165Z" fill="#342C40"/>
+ <path d="M186 154 C252 148 311 148 383 150 C472 152 560 151 652 149" fill="none" stroke="#FFF9FF" stroke-width="1.5" opacity=".65"/>
+ <!-- windows -->
+ <path d="M295 94 C323 77 351 73 410 72 L493 74 C526 75 546 87 569 107 L301 106Z" fill="url(#glass)" stroke="#F5ECFF" stroke-width="1.5" opacity=".96"/>
+ <path d="M419 73 L415 105" stroke="#C9B8D7" stroke-width="2" opacity=".55"/>
+ <path d="M498 76 L511 105" stroke="#B8A7CB" stroke-width="2" opacity=".45"/>
+ <path d="M306 100 C350 83 389 80 407 81" fill="none" stroke="#E9DDF7" stroke-width="2" opacity=".42"/>
+ <!-- hood shine -->
+ <path d="M541 111 C586 119 626 130 660 145" fill="none" stroke="#FFF9FF" stroke-width="2" opacity=".66"/>
+ <path d="M564 116 C600 126 633 136 653 146" fill="none" stroke="#DCCBF0" stroke-width="5" opacity=".16"/>
+ <!-- door and handles -->
+ <path d="M416 108 L410 158 M514 109 L526 157" stroke="#5B5268" stroke-width="1.3" opacity=".7"/>
+ <path d="M449 119h22" stroke="#F9F4FF" stroke-width="2" stroke-linecap="round" opacity=".75"/>
+ <path d="M447 123h27" stroke="#5A5265" stroke-width="1" opacity=".65"/>
+ <!-- grille -->
+ <path d="M632 137 L670 143 L666 153 L628 148Z" fill="#18151E" stroke="#D5C9E0" stroke-width="1"/>
+ <path d="M635 141h29 M633 145h32 M632 149h30" stroke="#8E819D" stroke-width="1"/>
+ <!-- headlights and glow -->
+ <ellipse cx="660" cy="132" rx="31" ry="24" fill="url(#lamp)" opacity=".4">
+  
+ </ellipse>
+ <path d="M650 126 L670 130 L668 136 L649 133Z" fill="#FFF8E8" stroke="#FFF" stroke-width=".8">
+  
+ </path>
+ <path d="M165 139l29-5 5 7-29 7z" fill="#B58BD9" opacity=".8"/>
+ <path d="M165 138l26-4" stroke="#EBD9FF" stroke-width="2" opacity=".8"/>
+ <!-- wheel arches -->
+ <path d="M231 166 C234 137 259 123 284 125 C309 127 324 143 327 168" fill="#17131E" stroke="#D5CADF" stroke-width="2"/>
+ <path d="M524 168 C528 139 550 125 576 126 C603 127 619 145 622 169" fill="#17131E" stroke="#D5CADF" stroke-width="2"/>
+ <!-- animated wheels -->
+ <g>
+  <g transform="translate(280 164)">
+   <circle r="28" fill="#08080D" stroke="#8E819E" stroke-width="2"/>
+   <circle r="21" fill="#272331" stroke="#C9BED6" stroke-width="1.5"/>
+   <g stroke="#D9CEE6" stroke-width="2.4" stroke-linecap="round">
+    <path d="M0-18V-5 M0 5V18 M-18 0H-5 M5 0H18 M-13-13L-4-4 M4 4L13 13 M13-13L4-4 M-4 4L-13 13">
+     <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+   </g>
+   <circle r="5.5" fill="#B7A8C8" stroke="#EFE7F7" stroke-width="1"/>
+  </g>
+  <g transform="translate(574 164)">
+   <circle r="28" fill="#08080D" stroke="#8E819E" stroke-width="2"/>
+   <circle r="21" fill="#272331" stroke="#C9BED6" stroke-width="1.5"/>
+   <g stroke="#D9CEE6" stroke-width="2.4" stroke-linecap="round">
+    <path d="M0-18V-5 M0 5V18 M-18 0H-5 M5 0H18 M-13-13L-4-4 M4 4L13 13 M13-13L4-4 M-4 4L-13 13">
+     <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.2s" repeatCount="indefinite"/>
+    </path>
+   </g>
+   <circle r="5.5" fill="#B7A8C8" stroke="#EFE7F7" stroke-width="1"/>
+  </g>
+ </g>
+ <!-- moving light sweep on paint -->
+ <path d="M250 96 C337 58 463 58 560 94" fill="none" stroke="#FFFFFF" stroke-width="3" opacity=".35" stroke-dasharray="30 410">
+  
+ </path>
+ <!-- tiny exhaust shimmer -->
+ <g fill="#B694DF" opacity=".38">
+  <circle cx="142" cy="153" r="3"></circle>
+  <circle cx="126" cy="157" r="2"></circle>
+ </g>
+ <rect x=".6" y=".6" width="828.8" height="228.8" rx="15.4" fill="none" stroke="#504064" stroke-opacity=".8"/>
+</g>
+</svg>

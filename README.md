@@ -5,13 +5,12 @@
   <img src="./assets/hero-motion.svg" width="100%" alt="Animated layered violet light waves on a dark background">
 </picture>
 
-# Артём Калинин · `blvxx`
 
 </div>
 
 **Backend · QA · Data Engineering · Reliability**
 
-Я Артём Калинин. Разрабатываю инженерные инструменты и воспроизводимые системы: проверяю надёжность API и webhook-интеграций, строю ETL и аналитические контуры, автоматизирую тестирование и расследование инцидентов.
+Разрабатываю инженерные инструменты и воспроизводимые системы: проверяю надёжность API и webhook-интеграций, строю ETL и аналитические контуры, автоматизирую тестирование и расследование инцидентов.
 
 <p align="center">
   <a href="https://blvxx.github.io/portfolio/"><strong>Инженерное портфолио</strong></a>

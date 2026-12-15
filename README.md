@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/saturn-still-v3.svg">
-  <img src="./assets/saturn-orbit-v3.svg" width="100%" alt="Animated Saturn with glowing violet rings, stars and cosmic nebula">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/saturn-still-v4.svg">
+  <img src="./assets/saturn-orbit-v4.svg" width="100%" alt="Animated Saturn with glowing violet rings, stars and cosmic nebula">
 </picture>
 
 

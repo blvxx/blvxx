@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=wave&color=0:252431,50:51475B,100:9A879B&height=160&section=header&text=ARTEM%20KALININ&fontSize=42&fontColor=F4EFF7&fontAlignY=45&animation=fadeIn" width="100%" alt="Artem Kalinin">
+<img src="./assets/hero-motion.svg" width="100%" alt="Animated dark purple wave banner">
 
 # Артём Калинин · `blvxx`
 
@@ -24,21 +24,8 @@
 <!-- Approved original 400x400 visual card. Add at assets/profile-card.webp without cropping or resizing. -->
 <!-- PROFILE_CARD_END -->
 
-<!-- PROFILE_ACTIVITY_START -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&size=16&duration=3200&pause=1100&color=94A3B8&center=true&vCenter=true&width=560&lines=Investigate+%C2%B7+Test+%C2%B7+Automate;Build+reliable+systems+with+clear+evidence" alt="Investigate, test and automate" />
-</p>
-<!-- PROFILE_ACTIVITY_END -->
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white" alt="pytest">
-  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white" alt="Playwright">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions">
+  <img src="./assets/tech-stack.svg" width="100%" alt="Python, FastAPI, SQL, PostgreSQL, pytest, Playwright, Docker and GitHub Actions">
 </p>
 
 ## Избранные проекты

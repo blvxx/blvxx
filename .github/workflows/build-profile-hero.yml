@@ -1,0 +1,38 @@
+name: Assemble profile hero image
+
+on:
+  push:
+    paths:
+      - "assets/_hero_upload/part-*.b64"
+
+permissions:
+  contents: write
+
+jobs:
+  assemble:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Decode and verify the image
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat assets/_hero_upload/part-*.b64 | tr -d '\r\n ' | base64 --decode > /tmp/ae86-violet-night.webp
+          echo "90c28545ee0695bd2de1562701a90015c97ae9f28e80ca47bbf5ff4a0091b49b  /tmp/ae86-violet-night.webp" | sha256sum --check -
+          file /tmp/ae86-violet-night.webp
+          mv /tmp/ae86-violet-night.webp assets/ae86-violet-night.webp
+          rm -rf assets/_hero_upload
+
+      - name: Commit verified image and remove temporary fragments
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- assets/ae86-violet-night.webp assets/_hero_upload
+          git commit -m "Publish generated profile hero [skip ci]"
+          git push

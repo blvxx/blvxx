@@ -81,14 +81,14 @@
  <!-- wheel arches -->
  <path d="M231 166 C234 137 259 123 284 125 C309 127 324 143 327 168" fill="#17131E" stroke="#D5CADF" stroke-width="2"/>
  <path d="M524 168 C528 139 550 125 576 126 C603 127 619 145 622 169" fill="#17131E" stroke="#D5CADF" stroke-width="2"/>
- <!-- animated wheels -->
+ <!-- static wheels -->
  <g>
   <g transform="translate(280 164)">
    <circle r="28" fill="#08080D" stroke="#8E819E" stroke-width="2"/>
    <circle r="21" fill="#272331" stroke="#C9BED6" stroke-width="1.5"/>
    <g stroke="#D9CEE6" stroke-width="2.4" stroke-linecap="round">
     <path d="M0-18V-5 M0 5V18 M-18 0H-5 M5 0H18 M-13-13L-4-4 M4 4L13 13 M13-13L4-4 M-4 4L-13 13">
-     <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.2s" repeatCount="indefinite"/>
+     
     </path>
    </g>
    <circle r="5.5" fill="#B7A8C8" stroke="#EFE7F7" stroke-width="1"/>
@@ -98,7 +98,7 @@
    <circle r="21" fill="#272331" stroke="#C9BED6" stroke-width="1.5"/>
    <g stroke="#D9CEE6" stroke-width="2.4" stroke-linecap="round">
     <path d="M0-18V-5 M0 5V18 M-18 0H-5 M5 0H18 M-13-13L-4-4 M4 4L13 13 M13-13L4-4 M-4 4L-13 13">
-     <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="2.2s" repeatCount="indefinite"/>
+     
     </path>
    </g>
    <circle r="5.5" fill="#B7A8C8" stroke="#EFE7F7" stroke-width="1"/>

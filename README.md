@@ -61,7 +61,6 @@
 
 ## Другие проекты
 
-- [Input Assistant](https://github.com/blvxx/Input-Assistant) — userscript для вспомогательного последовательного ввода: сохраняет фокус целевого поля, позицию курсора и поддерживает ограниченный набор contenteditable / form controls. Синтетические события не обходят ограничения сайтов.
 - [Web Development & SMM Services](https://blvxx.github.io/Web-Development-Services/) — отдельная клиентская витрина сайтов и digital-услуг.
 
 ## Принципы и прозрачность

@@ -35,10 +35,11 @@
 | **02 · Data Engineering** | [SmartStock ERP Analytics](https://github.com/blvxx/SmartStock-ERP-Analytics) | Полный демонстрационный pipeline в стиле 1С: CSV → Python ETL → контроль качества → SQLite/PostgreSQL → SQL-витрины → Streamlit. Архив исходников с SHA-256, replay detection, checkpoints, ABC/XYZ, закупки и forecasting с rolling backtesting. |
 | **03 · Quality Engineering** | [QA Engineering Labs](https://github.com/blvxx/qa-engineering-labs) | Набор исполняемых QA-проектов: 62 API automation теста, 31 Booking API тест, 24 Playwright checkout-сценария, FinTech Payment/Ledger sandbox и PostgreSQL/Airflow DWH data-quality pipeline. |
 | **04 · Backend Systems** | [Python Backend Projects](https://github.com/blvxx/python-backend-projects) | Telegram Business Assistant с PostgreSQL, Redis, идемпотентной обработкой и transactional outbox; AI Support Triage с retrieval, проверкой evidence и human review; детерминированный FastAPI-прототип AI Business Assistant. |
-| **05 · E-commerce Automation** | [Fluxus Lima](https://github.com/blvxx/Fluxus-Lima-Excel.CSV) | Локальный CLI и web UI для аудита CSV/XLSX-каталогов, сравнения выгрузок, проверки шаблонов Wildberries/Ozon, пользовательских правил, безопасного preview-first исправления и отчётов. Alpha; без подключения к кабинетам продавцов. |
-| **06 · Support Engineering** | [Application Support Labs](https://github.com/blvxx/application-support-labs) | L2 incident investigation, JSONL log triage, request-ID correlation, p95/5xx metrics, read-only SQL, Linux/Windows runbooks, Help Desk и синтетические incident simulations. |
-| **07 · Browser Automation** | [E2E Automation](https://github.com/blvxx/E2E-Automation) | Playwright regression для Todo-приложения и React + TypeScript Workboard: 12 Vitest domain tests и 6 Chromium E2E-сценариев для SPA. |
-| **08 · Analytics** | [Data Analytics & Dashboards](https://github.com/blvxx/Data-Analytics-Projects-Dashboards) | Пять аналитических кейсов: UCI Online Shoppers, Online Retail II, World Bank indicators, Customer Retention и Subscription Revenue; SQL, pandas, DuckDB и dashboards. |
+| **05 · Marketplace Operations** | [WB Operations Intelligence](https://github.com/blvxx/WB-Operations-Intelligence) | Запускаемый локальный MVP: CSV ingestion, SQLite, Streamlit, FastAPI, сверка складских движений и read-only выгрузки официального WB API. Синтетическое демо отделено от реальных данных; автоматическая синхронизация в SQLite — следующий этап. |
+| **06 · E-commerce Data Quality** | [Fluxus Lima](https://github.com/blvxx/Fluxus-Lima-Excel.CSV) | Локальный CLI и web UI для аудита CSV/XLSX-каталогов, сравнения выгрузок, проверки шаблонов Wildberries/Ozon, пользовательских правил, безопасного preview-first исправления и отчётов. Alpha; без подключения к кабинетам продавцов. |
+| **07 · Support Engineering** | [Application Support Labs](https://github.com/blvxx/application-support-labs) | L2 incident investigation, JSONL log triage, request-ID correlation, p95/5xx metrics, read-only SQL, Linux/Windows runbooks, Help Desk и синтетические incident simulations. |
+| **08 · Browser Automation** | [E2E Automation](https://github.com/blvxx/E2E-Automation) | Playwright regression для Todo-приложения и React + TypeScript Workboard: 12 Vitest domain tests и 6 Chromium E2E-сценариев для SPA. |
+| **09 · Analytics** | [Data Analytics & Dashboards](https://github.com/blvxx/Data-Analytics-Projects-Dashboards) | Пять аналитических кейсов: UCI Online Shoppers, Online Retail II, World Bank indicators, Customer Retention и Subscription Revenue; SQL, pandas, DuckDB и dashboards. |
 
 ## Инженерные направления
 
@@ -60,7 +61,7 @@
 
 ## Другие проекты
 
-- [Input Assistant](https://github.com/blvxx/Input-Assistant) — ранний Tampermonkey userscript для облегчения повторного ввода текста.
+- [Input Assistant](https://github.com/blvxx/Input-Assistant) — userscript для вспомогательного последовательного ввода: сохраняет фокус целевого поля, позицию курсора и поддерживает ограниченный набор contenteditable / form controls. Синтетические события не обходят ограничения сайтов.
 - [Web Development & SMM Services](https://blvxx.github.io/Web-Development-Services/) — отдельная клиентская витрина сайтов и digital-услуг.
 
 ## Принципы и прозрачность

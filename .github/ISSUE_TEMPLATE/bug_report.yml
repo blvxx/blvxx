@@ -1,0 +1,33 @@
+name: Profile issue
+description: Report a broken profile link, asset, or rendering problem.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What is wrong?
+      description: Describe the visible issue and where it appears.
+      placeholder: A link in the profile README points to the wrong project page.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include the page, browser, and steps needed to see the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or links
+      description: Remove private information before attaching screenshots.
+    validations:
+      required: false

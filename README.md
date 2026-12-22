@@ -18,10 +18,6 @@
   <a href="https://github.com/blvxx?tab=repositories"><strong>Все репозитории</strong></a>
 </p>
 
-<!-- PROFILE_CARD_START -->
-<!-- Approved original 400x400 visual card. Add at assets/profile-card.webp without cropping or resizing. -->
-<!-- PROFILE_CARD_END -->
-
 <p align="center">
   <img src="./assets/tech-stack.svg" width="100%" alt="Python, FastAPI, SQL, PostgreSQL, pytest, Playwright, Docker and GitHub Actions">
 </p>

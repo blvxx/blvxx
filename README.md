@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/ae86-violet-night.webp" width="100%" alt="Белый японский автомобиль на ночной горной дороге с фиолетовым освещением">
+<img src="./assets/jdm-violet-profile.webp" width="100%" alt="Фиолетовый японский спортивный автомобиль в ночном дрифте на горном серпантине, сакура и лунное освещение">
 
 </div>
 
@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://blvxx.github.io/portfolio/"><strong>Инженерное портфолио</strong></a>
   ·
-  <a href="https://blvxx.github.io/portfolio/case-studies.html"><strong>Технические разборы</strong></a>
+  <a href="https://blvxx.github.io/portfolio/#case-studies"><strong>Технические разборы</strong></a>
   ·
   <a href="https://github.com/blvxx?tab=repositories"><strong>Все публичные проекты</strong></a>
   ·

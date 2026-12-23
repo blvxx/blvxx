@@ -19,7 +19,11 @@
 </p>
 
 <p align="center">
-  <img src="./assets/tech-stack.svg" width="100%" alt="Python, FastAPI, SQL, PostgreSQL, pytest, Playwright, Docker and GitHub Actions">
+  <img src="./assets/tech-icons-silver-violet.png" width="100%" alt="Silver technology icons in a violet neon grid">
+  <br>
+  <sub>Python · FastAPI · SQL · PostgreSQL</sub>
+  <br>
+  <sub>pytest · Playwright · Docker · GitHub Actions</sub>
 </p>
 
 ## С чего начать

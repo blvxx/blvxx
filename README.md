@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="./assets/jdm-violet-profile.svg" width="100%" alt="Пониженное японское купе с жемчужно-лавандовым кузовом на ночном горном серпантине, фиолетовая луна и цветущая сакура">
+<img src="https://images.pexels.com/photos/16108563/pexels-photo-16108563.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" width="100%" alt="Фиолетовый модифицированный Nissan GT-R на автомобильной встрече. Фото: Noel Aph / Pexels">
 
 </div>
+
+<p align="center"><sub>Photo by <a href="https://www.pexels.com/photo/a-purple-modified-nissan-gt-r-16108563/">Noel Aph / Pexels</a> · Free to use under the <a href="https://www.pexels.com/license/">Pexels License</a></sub></p>
 
 # blvxx
 

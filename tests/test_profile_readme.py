@@ -83,7 +83,7 @@ class ProfileReadmeTests(unittest.TestCase):
             "images.pexels.com",
             "External profile photos must use the approved Pexels image CDN.",
         )
-        photo_id = re.search(r"^/photos/(\\d+)/", parsed.path)
+        photo_id = re.search(r"^/photos/(\d+)/", parsed.path)
         self.assertIsNotNone(photo_id, "The external image must be a Pexels photo asset.")
 
         self.assertIn(
@@ -93,7 +93,7 @@ class ProfileReadmeTests(unittest.TestCase):
         )
         self.assertRegex(
             self.readme,
-            rf"https://www\\.pexels\\.com/photo/[^)\\s]*-{photo_id.group(1)}/",
+            rf"https://www\.pexels\.com/photo/[^)\s]*-{photo_id.group(1)}/",
             "The README must credit the original Pexels photo page.",
         )
 

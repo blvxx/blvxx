@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://images.pexels.com/photos/16108563/pexels-photo-16108563.jpeg?auto=compress&cs=tinysrgb&fit=crop&h=627&w=1200" width="100%" alt="Фиолетовый модифицированный Nissan GT-R на автомобильной встрече. Фото: Noel Aph / Pexels">
+
 
 </div>
 

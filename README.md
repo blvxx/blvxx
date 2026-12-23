@@ -4,7 +4,7 @@
 
 </div>
 
-<p align="center"><sub>Photo by <a href="https://www.pexels.com/photo/a-purple-modified-nissan-gt-r-16108563/">Noel Aph / Pexels</a> · Free to use under the <a href="https://www.pexels.com/license/">Pexels License</a></sub></p>
+
 
 # blvxx
 

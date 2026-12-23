@@ -1,10 +1,6 @@
-<div align="center">
-
-
-
-</div>
-
-
+<p align="center">
+  <img src="./assets/blvxx-brand-header.webp" width="100%" alt="BLVXX brand wordmark">
+</p>
 
 # blvxx
 

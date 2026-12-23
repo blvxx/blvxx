@@ -67,11 +67,35 @@ class ProfileReadmeTests(unittest.TestCase):
 
         self.assertFalse(missing, "Broken local README references: " + ", ".join(missing))
 
-    def test_first_profile_image_is_a_repository_asset(self) -> None:
+    def test_first_profile_image_is_local_or_credited_pexels_photo(self) -> None:
         first_image = self.parser.images[0]
-        target = local_target(first_image.get("src", ""))
-        self.assertIsNotNone(target, "The profile hero image should be stored in this repository.")
-        self.assertTrue(target.is_file(), "The profile hero image must exist as a file.")
+        source = first_image.get("src", "").strip()
+        target = local_target(source)
+
+        if target is not None:
+            self.assertTrue(target.is_file(), "A local profile hero image must exist as a file.")
+            return
+
+        parsed = urlsplit(source)
+        self.assertEqual(parsed.scheme, "https", "External profile images must use HTTPS.")
+        self.assertEqual(
+            parsed.netloc,
+            "images.pexels.com",
+            "External profile photos must use the approved Pexels image CDN.",
+        )
+        photo_id = re.search(r"^/photos/(\\d+)/", parsed.path)
+        self.assertIsNotNone(photo_id, "The external image must be a Pexels photo asset.")
+
+        self.assertIn(
+            "https://www.pexels.com/license/",
+            self.readme,
+            "An external Pexels photo must include its license link.",
+        )
+        self.assertRegex(
+            self.readme,
+            rf"https://www\\.pexels\\.com/photo/[^)\\s]*-{photo_id.group(1)}/",
+            "The README must credit the original Pexels photo page.",
+        )
 
 
 if __name__ == "__main__":
